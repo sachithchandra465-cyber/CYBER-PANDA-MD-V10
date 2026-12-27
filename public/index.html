@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090812">
+  <meta name="description" content="CYBER PANDA MD V10 WhatsApp bot management platform">
+  <title>CYBER PANDA MD V10</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">🐼</span><span><b>CYBER PANDA</b><small>MD V10 PLATFORM</small></span></a>
+    <div class="nav-label">WORKSPACE</div>
+    <button class="nav-item active" data-view="overview"><span>▦</span> Overview</button>
+    <button class="nav-item" data-view="connection"><span>⌁</span> WhatsApp Connect</button>
+    <button class="nav-item" data-view="settings"><span>⚙</span> Bot Settings</button>
+    <div class="nav-label">MANAGEMENT</div>
+    <button class="nav-item" data-view="api"><span>⌘</span> API Center</button>
+    <button class="nav-item" data-view="support"><span>◉</span> Support</button>
+    <div class="sidebar-bottom"><div class="avatar">SC</div><div><b>Sachith Chandra</b><small>Platform Owner</small></div><span class="online-dot"></span></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <div><span class="eyebrow">CONTROL CENTER</span><h1 id="pageTitle">Overview</h1></div>
+      <div class="top-actions"><span class="server-pill"><i></i> <span id="serverStatus">Checking server</span></span><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">☼</button></div>
+    </header>
+
+    <section class="view active" id="overview">
+      <div class="hero">
+        <div class="hero-copy"><span class="tag">✦ YOUR BOT MANAGEMENT SPACE</span><h2>Welcome to the<br><em>Cyber Panda</em> universe.</h2><p>Manage your WhatsApp automation platform from one clean control panel.</p><button class="primary-btn" data-go="connection">Connect WhatsApp <span>→</span></button></div>
+        <div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="panda">🐼</div><div class="hero-chip">V10 · SYSTEM</div></div>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card"><div class="stat-top"><span>WhatsApp status</span><span class="stat-icon">⌁</span></div><strong id="waStat">Not connected</strong><small>Connect a WhatsApp account to begin</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Platform status</span><span class="stat-icon">◈</span></div><strong class="good">Online</strong><small>Web dashboard is running</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Bot version</span><span class="stat-icon">✧</span></div><strong>V10.0</strong><small>CYBER PANDA MD</small></article>
+      </div>
+      <div class="content-grid">
+        <article class="panel"><div class="panel-heading"><div><span class="eyebrow">GET STARTED</span><h3>Quick actions</h3></div><span class="panel-symbol">✦</span></div><div class="quick-list"><button data-go="connection"><span class="quick-icon purple">⌁</span><span><b>WhatsApp Connect</b><small>Pairing code and QR connection setup</small></span><span class="arrow">→</span></button><button data-go="settings"><span class="quick-icon pink">⚙</span><span><b>Bot configuration</b><small>Set your bot preferences</small></span><span class="arrow">→</span></button><button data-go="api"><span class="quick-icon blue">⌘</span><span><b>API Center</b><small>Integration information</small></span><span class="arrow">→</span></button></div></article>
+        <article class="panel activity"><div class="panel-heading"><div><span class="eyebrow">SYSTEM</span><h3>Platform information</h3></div></div><div class="info-row"><span>Dashboard</span><b class="good">Ready</b></div><div class="info-row"><span>Backend API</span><b id="apiHealth">Checking…</b></div><div class="info-row"><span>WhatsApp engine</span><b class="muted">Not configured</b></div><p class="notice">This starter includes the dashboard and server foundation. Live WhatsApp pairing, user accounts and secure session storage must be configured before production use.</p></article>
+      </div>
+    </section>
+
+    <section class="view" id="connection">
+      <div class="section-intro"><span class="eyebrow">DEVICE MANAGEMENT</span><h2>WhatsApp connection</h2><p>Choose a connection method. Live pairing will be enabled after the secure WhatsApp service is installed.</p></div>
+      <div class="connect-grid">
+        <article class="panel connect-card"><div class="connect-icon">⌗</div><h3>Pairing code</h3><p>Link your WhatsApp account using your phone number and a pairing code.</p><label for="phoneNumber">WhatsApp number with country code</label><input id="phoneNumber" placeholder="947XXXXXXXX" inputmode="numeric"><button class="primary-btn full" id="pairBtn">Generate pairing code</button><div class="result-box" id="pairResult">Pairing service not configured</div></article>
+        <article class="panel connect-card"><div class="connect-icon pink-icon">▦</div><h3>QR code</h3><p>Scan a QR code from WhatsApp → Linked devices → Link a device.</p><div class="qr-placeholder"><span>▦</span><small>QR code will appear here<br>when WhatsApp service is configured</small></div><button class="secondary-btn full" id="qrBtn">Check QR connection</button><div class="result-box" id="qrResult">Waiting for WhatsApp service</div></article>
+      </div>
+      <div class="notice wide-notice">Security: Never share your WhatsApp pairing code, QR code, or session credentials with anyone. Do not commit session files to GitHub.</div>
+    </section>
+
+    <section class="view" id="settings">
+      <div class="section-intro"><span class="eyebrow">CUSTOMIZATION</span><h2>Bot settings</h2><p>These are front-end preferences for the starter dashboard.</p></div>
+      <article class="panel settings-panel"><label>Bot display name<input id="botName" value="CYBER PANDA MD"></label><label>Command prefix<input id="prefix" value="." maxlength="5"></label><label class="toggle-row"><span><b>Auto reply</b><small>Preference preview only; bot engine is not connected.</small></span><input type="checkbox" id="autoReply" checked><i></i></label><button class="primary-btn" id="saveSettings">Save preferences</button><span class="save-message" id="saveMessage"></span></article>
+    </section>
+
+    <section class="view" id="api">
+      <div class="section-intro"><span class="eyebrow">DEVELOPER TOOLS</span><h2>API center</h2><p>Backend starter endpoint information.</p></div>
+      <article class="panel endpoint"><span class="method">GET</span><code>/api/health</code><span class="endpoint-desc">Check whether the platform server is online.</span></article>
+      <article class="panel endpoint"><span class="method">GET</span><code>/api/whatsapp/status</code><span class="endpoint-desc">Read WhatsApp connection configuration status.</span></article>
+      <div class="notice wide-notice">No public API keys are created in this starter. Add authentication, authorization, rate limits and secret management before exposing private endpoints.</div>
+    </section>
+
+    <section class="view" id="support">
+      <div class="section-intro"><span class="eyebrow">WE ARE HERE TO HELP</span><h2>Support center</h2><p>Project owner and platform information.</p></div>
+      <article class="panel support-card"><div class="support-panda">🐼</div><h3>CYBER PANDA MD V10</h3><p>Developed by <b>Sachith Chandra</b></p><span class="tag">OFFICIAL PLATFORM</span></article>
+    </section>
+    <footer>© 2026 CYBER PANDA MD · Developed by <b>Sachith Chandra</b></footer>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "cyber-panda-md-v10",
+  "version": "1.0.0",
+  "description": "CYBER PANDA MD WhatsApp bot management platform starter",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
